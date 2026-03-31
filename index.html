@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athi River Steel Ltd - Part of Ubiquity Group</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white font-['Source_Sans_Pro']">
+    <!-- Navigation Menu Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#1e3a8a] border-b border-gray-700">
+        <div class="container mx-auto px-6 py-6">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-4">
+                    <img src="images/athi-river-steel-logo-light.png" alt="Athi River Steel Logo" class="h-16">
+                    <img src="images/ubiquity-group-logo.png" alt="Ubiquity Logo" class="h-16">
+                </div>
+                
+                <!-- Navigation Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-white hover:text-gray-300 font-medium text-sm transition-colors">About Us</a>
+                    <a href="#products" class="text-white hover:text-gray-300 font-medium text-sm transition-colors">Products</a>
+                    <a href="#contact" class="text-white hover:text-gray-300 font-medium text-sm transition-colors">Contact Us</a>
+                </nav>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <nav id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#about" class="block py-2 text-white hover:text-gray-300 font-medium text-sm">About Us</a>
+                <a href="#products" class="block py-2 text-white hover:text-gray-300 font-medium text-sm">Products</a>
+                <a href="#contact" class="block py-2 text-white hover:text-gray-300 font-medium text-sm">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Steel Manufacturing Background -->
+    <section class="relative h-screen bg-cover bg-center hero-section" style="background-image: url('images/hero-photo.jpg');">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <!-- Empty hero section with only background image -->
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-gradient-to-b from-blue-900 to-blue-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-5xl font-bold text-center mb-16 text-white">About Athi River Steel Ltd</h2>
+                
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <!-- Left side - Company Logo -->
+                    <div class="text-center md:text-left">
+                        <img src="images/athi-river-steel-logo-light.png" alt="Athi River Steel Logo" class="h-48 mx-auto md:mx-0">
+                    </div>
+                    
+                    <!-- Right side - Company Description -->
+                    <div class="space-y-4">
+                        <p class="text-lg text-gray-100 leading-relaxed">
+                            Athi River Steel Ltd is part of Ubiquity Group's Steel Vertical, established to support the growing demand for construction steel in Kenya and East Africa.
+                        </p>
+                        <p class="text-lg text-gray-100 leading-relaxed">
+                            The company manufactures steel products used across infrastructure, construction, and industrial applications, with a strong focus on operational excellence, reliability, and long-term growth.
+                        </p>
+                        <p class="text-lg text-gray-100 leading-relaxed">
+                            Our operations are located in Athi River, a key industrial hub, enabling efficient sourcing, production, and distribution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Products Section -->
+    <section id="products" class="py-24 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gray-900">Our Products</h2>
+            
+            <div class="grid md:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
+                <!-- Left side - TMT Bars Information -->
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-semibold text-blue-900">TMT Bars</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Athi River Steel Ltd manufactures TMT bars in various sizes to meet the needs of different construction applications.
+                    </p>
+                    
+                    <h4 class="text-xl font-semibold text-gray-900">Applications</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-900 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Residential construction</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-900 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Commercial buildings</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-900 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Infrastructure projects</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-900 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Industrial construction</span>
+                        </li>
+                    </ul>
+                    
+                    <p class="text-lg text-blue-900 font-medium">
+                        Our focus is on consistent quality, strength, and reliability.
+                    </p>
+                </div>
+                
+                <!-- Right side - TMT Bars Image -->
+                <div class="text-center">
+                    <img src="images/tmt-bars-photo.jpg" alt="TMT Bars" class="rounded-lg w-full border border-gray-200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section class="py-24 bg-gradient-to-b from-white to-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gray-900">Sustainability</h2>
+            
+            <!-- SDG Icons -->
+            <div class="flex justify-center space-x-12 mb-16">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-900 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-white font-bold text-lg">SDG 9</span>
+                    </div>
+                    <p class="text-sm text-gray-700">Industry, Innovation & Infrastructure</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-900 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-white font-bold text-lg">SDG 12</span>
+                    </div>
+                    <p class="text-sm text-gray-700">Responsible Consumption & Production</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-blue-900 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-white font-bold text-lg">SDG 8</span>
+                    </div>
+                    <p class="text-sm text-gray-700">Decent Work & Economic Growth</p>
+                </div>
+            </div>
+            
+            <!-- Sustainability Text -->
+            <div class="max-w-4xl mx-auto text-center space-y-6">
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    At Athi River Steel Ltd, sustainability is embedded in how we manufacture steel. Our operations focus on recycling steel scrap, reducing reliance on primary steel production and supporting a more circular industrial economy.
+                </p>
+                
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    By producing steel from recycled materials, we contribute to lower carbon emissions, reduced industrial waste, and more efficient use of natural resources.
+                </p>
+                
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    In addition, Athi River Steel Ltd supports local economic development through:
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6 text-left max-w-3xl mx-auto">
+                    <div class="flex items-start">
+                        <i class="fas fa-arrow-right text-blue-900 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Creating stable industrial employment</span>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-arrow-right text-blue-900 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Supporting local supply chains</span>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-arrow-right text-blue-900 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Strengthening domestic manufacturing capacity</span>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-arrow-right text-blue-900 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Contributing to infrastructure development across Kenya and East Africa</span>
+                    </div>
+                </div>
+                
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    As part of Ubiquity Group's Steel Vertical, Athi River Steel Ltd is committed to building a responsible, efficient, and sustainable steel manufacturing platform that supports long-term industrial growth.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Part of Ubiquity Group Section -->
+    <section class="py-24 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gray-900">Part of Ubiquity Group</h2>
+            
+            <div class="max-w-4xl mx-auto text-center mb-16 space-y-6">
+                <p class="text-xl text-gray-700 leading-relaxed">
+                    Athi River Steel Ltd is part of Ubiquity Group's Steel Vertical, focused on building scalable and efficient steel manufacturing businesses.
+                </p>
+                <p class="text-xl text-blue-900 font-semibold">Ubiquity Group focuses on:</p>
+            </div>
+            
+            <!-- Four Focus Areas with Icons -->
+            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <div class="text-center p-8 bg-white rounded-lg border border-gray-200 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-cogs text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Operational excellence</h3>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-lg border border-gray-200 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Strategic growth</h3>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-lg border border-gray-200 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-building text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Industry consolidation</h3>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-lg border border-gray-200 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-coins text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Long-term value creation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-white to-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
+                <!-- Left side - Logos -->
+                <div class="text-center md:text-left">
+                    <div class="flex flex-col md:flex-row items-center justify-center md:justify-start space-y-6 md:space-y-0 md:space-x-8">
+                        <img src="images/athi-river-steel-logo-dark.png" alt="Athi River Steel Logo" class="h-40">
+                        <img src="images/ubiquity-group-logo.png" alt="Ubiquity Logo" class="h-20">
+                    </div>
+                </div>
+                
+                <!-- Right side - Contact Information -->
+                <div class="text-center md:text-right space-y-4">
+                    <h3 class="text-2xl font-semibold">Athi River Steel Ltd</h3>
+                    <p class="text-lg">Mombasa Road, Kenya</p>
+                    <p class="text-lg">
+                        <i class="fas fa-envelope mr-2"></i>
+                        Email: <a href="mailto:info@athiriversteel.com" class="text-gray-300 hover:text-white transition-colors">info@athiriversteel.com</a>
+                    </p>
+                    <p class="text-lg">
+                        <i class="fas fa-phone mr-2"></i>
+                        Phone: (+254) 740910573
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2026 Athi River Steel Ltd. Part of Ubiquity Group. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Toggle Button -->
+    <a href="https://wa.me/254740910573" target="_blank" class="fixed bottom-8 right-8 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition-all duration-300 hover:scale-110 z-50" id="whatsapp-btn">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
